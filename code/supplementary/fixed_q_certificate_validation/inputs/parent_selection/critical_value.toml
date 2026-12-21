@@ -1,0 +1,24 @@
+centers = [-0.9, 0.0, 0.9]
+completed_utc = "2026-07-21T09:44:50.346Z"
+config_signature = "sha256:3f4988563f1583399e3173b96c8cd8472cb05edbac326f4b08c54684bb866674"
+critical_value = 0.7823840475541493
+index = 0
+kind = "critical_value"
+pointwise_quantiles = [0.7823840475541493, 0.7800466171552681, 0.7669901110706397]
+runtime_seconds = 7.300424098968506
+seed = 288585935
+source_signature = "sha256:d79707be9dd5fbbc8e3a3e05f3067fa24cbc9a991ea40ef1d4b90dff9f590ded"
+status = "complete"
+trials_per_center = 200000
+
+[metadata]
+ap_simulation_hash = "sha256:9e7e021552f811c5b610a43b5d98e80c23520dd4c73bae4340dd0e2228b28e79"
+architecture = "x86_64"
+canonical_certificate_hash = "sha256:fe67259539a4294d4bb40a35f6a84727d06825b08951592f819414e83a9173d6"
+created_utc = "2026-07-21T09:44:42.837Z"
+hostname = "pite2024"
+julia_version = "1.11.5"
+kernel = "Linux"
+transitive_backend_hash = "sha256:ca595a7f59f17a904f8002406c98aac3dc220cf7cd47a333625347b853cbf6e7"
+wrapper_hash = "sha256:4b700e193dd467edba2c7409096f53f938ed80ce143fc69c473bc0521ad85bd1"
+

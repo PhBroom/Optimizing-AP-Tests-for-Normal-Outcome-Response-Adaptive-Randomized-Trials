@@ -1,0 +1,14 @@
+\begin{table}[h]
+\centering
+\caption{Runtime and accuracy of Gauss-Legendre quadrature relative to Welch-Satterthwaite, averaged over all ESS values and variance regimes. Reference: WS mean max error $= 6.32 \cdot 10^{-4}$. An error ratio $> 1$ indicates WS is more accurate.}
+\label{tab:gl-vs-ws}
+\begin{tabular}{lrr}
+\toprule
+Method & Mean speedup vs.\ WS & Mean error ratio (GL/WS) \\
+\midrule
+GL $n=4$ & $36.3\times$ & $67.4\times$ \\
+GL $n=16$ & $202.1\times$ & $0.94\times$ \\
+GL $n=32$ & $515.6\times$ & $0.00959\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}

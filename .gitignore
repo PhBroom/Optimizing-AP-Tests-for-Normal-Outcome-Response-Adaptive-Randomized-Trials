@@ -1,0 +1,23 @@
+# OS and editor files
+.DS_Store
+desktop.ini
+.vscode/
+.idea/
+~$*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Generated simulation outputs and logs
+code/**/results/generated/*
+!code/**/results/generated/.gitkeep
+code/**/logs/
+*.log

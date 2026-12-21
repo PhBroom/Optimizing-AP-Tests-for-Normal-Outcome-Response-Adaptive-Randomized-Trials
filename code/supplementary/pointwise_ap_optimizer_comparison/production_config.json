@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "design": {
+    "null_control_mean": 0.0,
+    "null_treatment_mean": 0.0,
+    "alternative_control_mean": 0.0,
+    "alternative_treatment_mean": -0.5,
+    "true_sigma": 0.9,
+    "Tsize": 140,
+    "run_in": 140,
+    "alpha_level": 0.025,
+    "prior_ess_1": 2,
+    "prior_ess_2": 2,
+    "treatment_prior_shift": 0.0,
+    "bounds": {
+      "m0": [-4.0, 4.0],
+      "N_init": [4, 100],
+      "c": [0.01, 4.0]
+    }
+  },
+  "optimization": {
+    "power_threshold": 0.8,
+    "penalty_weight": 7.142857142857143,
+    "num_trials": 50000,
+    "n_runs": 100,
+    "budgets": [
+      {"id": "b100_i10_f90", "initial_evals": 10, "followup_evals": 90},
+      {"id": "b250_i25_f225", "initial_evals": 25, "followup_evals": 225},
+      {"id": "b500_i50_f450", "initial_evals": 50, "followup_evals": 450}
+    ]
+  },
+  "methods": [
+    "hyperopt_tpe",
+    "random_search",
+    "latin_hypercube",
+    "gp_ucb"
+  ],
+  "gp_ucb": {
+    "kappa": 2.576
+  },
+  "parallel": {
+    "processes": 10,
+    "julia_workers_per_process": 10
+  },
+  "seeds": {
+    "master": 20260720
+  },
+  "resume_compatible_config_signatures": [
+    "sha256:0af35643fbbd8ae2d48d84427b8790b7498efb80b9b701900c22ea75d643e8bd"
+  ]
+}

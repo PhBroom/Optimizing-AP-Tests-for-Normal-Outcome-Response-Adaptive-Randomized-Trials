@@ -1,0 +1,19 @@
+alpha_target = 0.025
+certification_mesh_probit_penalty = 0.016456411079554274
+config_signature = "sha256:3f4988563f1583399e3173b96c8cd8472cb05edbac326f4b08c54684bb866674"
+created_utc = "2026-07-21T09:45:34.993Z"
+critical_value = 0.7823840475541493
+family_delta = 0.01
+grid_argmax_location = -0.695
+grid_max_rate = 0.025815
+kind = "oracle_summary"
+lipschitz_constant = 13.14684396244359
+n_points = 721
+per_tail_per_point = 6.934812760055479e-6
+simultaneous_continuous_upper = 0.0282187713870865
+simultaneous_lower_supremum = 0.02430202009668818
+source_signature = "sha256:d79707be9dd5fbbc8e3a3e05f3067fa24cbc9a991ea40ef1d4b90dff9f590ded"
+status = "complete"
+trials_per_point = 200000
+unsafe_confirmed = false
+

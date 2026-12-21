@@ -1,0 +1,70 @@
+# Fixed-q certificate validation (supplement, sec:cert_empirical_validation),
+# rerun 2026-10 with the production backends of code/Optimization.
+schema_version = "2.0"
+study_id = "fixed_q_certificate_validation"
+
+[design]
+mu_prior = 1.5
+N_init = 60
+tp = 0.3
+k = 1.0
+prior_ess_1 = 2
+prior_ess_2 = 3
+Tsize = 140
+run_in = 140
+true_sigma = 0.9
+alpha_target = 0.025
+true_gap = 0.5
+
+[pilot_source]
+study_id = "fixed_q_delta_calibration"
+selected_location = -0.695
+# Probability scale of the old AP statistic; the fixed q (log-odds scale) must
+# lie below logit(reference_critical_value).
+reference_critical_value = 0.7823840475541493
+discovery_grid_rate = 0.025815
+independent_confirmation_rate = 0.024904
+independent_confirmation_lower_99 = 0.024394066958038228
+# Hash of the copy in inputs/parent_selection/ (its config_path line redacted);
+# the archived original had parent_manifest_hash_original.
+parent_manifest_hash = "sha256:d242a93e6494670c9126d7061691953043eea30ead1e9e6528a8e9a05df5059a"
+parent_manifest_hash_original = "sha256:0efe0e7900d1a4b82c443ca108071de20094a0acea16ca31a993f70625239b7d"
+parent_oracle_summary_hash = "sha256:7a29a4faa2ba037b961bc21e1d2485ef4db8f9077c3ec563721912b350db782d"
+parent_critical_checkpoint_hash = "sha256:b343112a0796276fd8de8f74c18282bc8b1a2f16398703055e0562f15a74235d"
+parent_failed_confirmation_hash = "sha256:af40191bb0931896df42ed3667ff866aec2179cb0fd63cd3d0e849edfd789451"
+
+[critical_value]
+method = "fixed_location_empirical_target_quantile"
+selected_location = -0.695
+target_rejection_rate = 0.027
+trials = 200000
+seed_block = 101
+
+[confirmation]
+trials = 500000
+one_sided_tail = 0.01
+upper_guardrail = 0.030
+seed_block = 38000
+# User decision 2026-10-21: if the one-shot confirmation fails, the run stops
+# and the failure is reported; there is no second attempt.
+no_repeat = true
+
+[certification]
+repetitions = 1000
+# User decision 2026-10-21: the per-design budget of the production certificate
+# (360 locations, 100,000 trials per location) with the neighbour tail delta/2
+# per location (one look, one design). The original run used 720 x 50,000 with
+# the union tail delta/720.
+n_points = 360
+trials_per_point = 100000
+lipschitz_delta = 0.025
+tail_rule = "neighbour_pair"
+seed_block_start = 5000
+
+[parallel]
+julia_workers = 199
+total_julia_processes = 200
+
+[seeds]
+first_evaluation_seed = 288586938
+previous_study_last_evaluation_seed = 288586937

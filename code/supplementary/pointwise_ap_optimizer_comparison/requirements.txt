@@ -1,0 +1,7 @@
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+hyperopt==0.2.7
+bayesian-optimization==3.2.2
+juliacall==0.9.34
+setuptools<81

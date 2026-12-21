@@ -1,0 +1,10 @@
+config_signature = "sha256:612e14819cb1f820a5fb7df9a113e1df8a02b835beeee5c700dc6209f720840f"
+critical_checkpoint_hash = "sha256:fe36fd8b983f27b798a9a53c0f43af954ede2069287280f0a6c0a13db0467187"
+critical_value = 1.250246259292377
+frozen_manifest_hash = "sha256:54f842802ef3067d75e5eba84a88ca62bc71819fdfa2c94a0dd0008d5b52f7a6"
+locked_utc = "2026-10-21T23:42:20.224Z"
+schema_version = "1.0"
+selected_location = -0.695
+source_signature = "sha256:193ab4cb10b98ccbd2dcb2e67acc8adea1c9b6bc9f2cdc299ef73a353f42ae7f"
+study_id = "fixed_q_certificate_validation"
+

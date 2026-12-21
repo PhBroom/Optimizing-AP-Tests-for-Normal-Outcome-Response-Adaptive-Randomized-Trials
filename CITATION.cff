@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or reproduction package, please cite the accompanying paper."
+title: "Design Calibration and Finite-Sample Inference for Bayesian Response-Adaptive Randomization with Normal Outcomes and Unknown Variances"
+type: software
+authors:
+  - family-names: Besendorfer
+    given-names: Philipp
+    email: philipp.besendorfer01@gmail.com
+    affiliation: "University of Regensburg, Faculty of Informatics and Data Science"
+  - family-names: Villar
+    given-names: Sofía
+    affiliation: "MRC Biostatistics Unit, University of Cambridge"
+  - family-names: Jaki
+    given-names: Thomas
+    affiliation: "University of Regensburg and MRC Biostatistics Unit, University of Cambridge"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/PhBroom/Optimizing-AP-Tests-for-Normal-Outcome-Response-Adaptive-Randomized-Trials"
+preferred-citation:
+  type: article
+  title: "Design Calibration and Finite-Sample Inference for Bayesian Response-Adaptive Randomization with Normal Outcomes and Unknown Variances"
+  authors:
+    - family-names: Besendorfer
+      given-names: Philipp
+      email: philipp.besendorfer01@gmail.com
+    - family-names: Villar
+      given-names: Sofía
+    - family-names: Jaki
+      given-names: Thomas
+  year: 2026

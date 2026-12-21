@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.1",
+  "grid": {
+    "k": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+    "prior_ess_2": [2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "family_size": 90
+  },
+  "design": {
+    "prior_ess_1": 2,
+    "treatment_prior_shift": 0.0,
+    "Tsize": 140,
+    "run_in": 140,
+    "true_sigma": 0.9,
+    "true_gap": 0.5,
+    "power_target": 0.8,
+    "bounds": {
+      "mu_prior_tuned": [-4.0, 4.0],
+      "N_init_raw": [4.0, 100.0],
+      "tp": [0.01, 2.0]
+    },
+    "max_evals": 500,
+    "penalty_weight": 1000.0
+  },
+  "ap": {
+    "alpha_target": 0.025,
+    "delta_global": 0.025,
+    "eta_global": 0.05,
+    "screen_trials": 50000,
+    "wald_z": 1.96,
+    "mcse_calibration": {
+      "lhs_samples": 100,
+      "prior_ess_2": 2,
+      "seed": 42
+    },
+    "certificate": {
+      "rounds": 1,
+      "looks": 8,
+      "n_points": 360,
+      "trials_per_point": 100000,
+      "pilot_trials": 20000,
+      "diagnostic_trials": 200000,
+      "alternative_points": 3
+    }
+  },
+  "randomization_test": {
+    "search_trials": 10000,
+    "verification_trials": 100000,
+    "randomizations": 1000,
+    "wald_z": 1.96
+  },
+  "parallel": {
+    "processes": 8,
+    "julia_workers_per_process": 25
+  },
+  "seeds": {
+    "hyperopt": 1234,
+    "search_julia": 50000,
+    "ap_certificate": 3000000,
+    "randomization_test_verification": 999000000
+  }
+}
